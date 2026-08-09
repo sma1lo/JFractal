@@ -6,9 +6,8 @@ public class FractalWindow {
     public static FractalPanel init() {
         JFrame frame = new JFrame("JFractal");
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-        frame.setSize(Config.WIDTH, Config.HEIGHT);
         frame.setLocationRelativeTo(null);
-
+        frame.setExtendedState(JFrame.MAXIMIZED_BOTH);
         FractalPanel canvas = new FractalPanel();
         frame.add(canvas);
 
