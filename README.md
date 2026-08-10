@@ -7,7 +7,9 @@ A real-time, CPU-bound [Julia Set](https://en.wikipedia.org/wiki/Julia_set) frac
 </p>
 
 
-> **Note:** If you want to check the results of the program, follow the link to the [assets](assets/) folder, which contains the most interesting examples of fractals.
+> [!NOTE]
+> If you want to check the results of the program, follow the link to the [assets](assets/) folder, which contains the most interesting examples of fractals.
+
 ---
 
 ## Features
