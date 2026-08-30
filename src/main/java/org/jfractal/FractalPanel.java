@@ -8,7 +8,6 @@ import java.util.Random;
 import java.util.stream.IntStream;
 
 public class FractalPanel extends JPanel {
-
     private BufferedImage image;
     private int[] pixels;
     private final Random rnd = new Random();
