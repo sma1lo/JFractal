@@ -1,6 +1,5 @@
 # JFractal
-
-A real-time, CPU-bound [Julia Set](https://en.wikipedia.org/wiki/Julia_set) fractal visualization engine built with Java Swing. JFractal implements continuous parameter-space exploration with dynamic color mapping, delivering a self-evolving mathematical visualization through pixel-accurate rendering.
+A real-time [Julia Set](https://en.wikipedia.org/wiki/Julia_set) fractal visualizer written in Java Swing with dynamic HSB color mapping and continuous parameter drift.
 
 <p align="center">
   <img src="assets/25.png" alt="JFractal Preview" width="80%">
