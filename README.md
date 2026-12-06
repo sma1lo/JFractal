@@ -13,7 +13,7 @@ A real-time [Julia Set](https://en.wikipedia.org/wiki/Julia_set) fractal visuali
 
 ## Features
 
-* **Dynamic Julia Parameter Drift:** The complex parameter c slowly moves and occasionally jumps to new positions, generating different Julia set shapes — from tree-like structures to scattered dust patterns.
+* **Dynamic Julia Parameter Drift:** The complex parameter c slowly moves and occasionally jumps to new positions, generating different Julia set shapes.
 * **HSB-Based Color Mapping:** Colors are assigned based on how fast each pixel escapes the fractal, using the HSB model where hue shifts over time, saturation changes with depth, and brightness indicates escape speed.
 * **Adaptive Iteration Depth:** The number of calculation steps per pixel automatically adjusts between 55-85, balancing visual detail and performance.
 * **Automated Parameter Space Exploration:** Every 9-13 seconds, the system randomly picks a new c value, occasionally exploring wider areas of the complex plane.
@@ -43,10 +43,10 @@ cd JFractal
 
 3. Compile the source code:
 ```bash
-javac org/jfractal/*.java
+./gradlew build
 ```
 
 4. Run the application:
 ```bash
-java org.jfractal.Launcher
+./gradlew run
 ```
