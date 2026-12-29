@@ -3,50 +3,24 @@ A real-time [Julia Set](https://en.wikipedia.org/wiki/Julia_set) fractal visuali
 
 <p align="center">
   <img src="assets/25.png" alt="JFractal Preview" width="80%">
+  <br>
+  <sub>More generated fractal samples are available in the <a href="assets/">assets/</a> directory.</sub>
 </p>
-
-
-> [!NOTE]
-> If you want to check the results of the program, follow the link to the [assets](assets/) folder, which contains the most interesting examples of fractals.
 
 ---
 
 ## Features
 
-* **Dynamic Julia Parameter Drift:** The complex parameter c slowly moves and occasionally jumps to new positions, generating different Julia set shapes.
-* **HSB-Based Color Mapping:** Colors are assigned based on how fast each pixel escapes the fractal, using the HSB model where hue shifts over time, saturation changes with depth, and brightness indicates escape speed.
-* **Adaptive Iteration Depth:** The number of calculation steps per pixel automatically adjusts between 55-85, balancing visual detail and performance.
-* **Automated Parameter Space Exploration:** Every 9-13 seconds, the system randomly picks a new c value, occasionally exploring wider areas of the complex plane.
-* **Full-Screen Canvas Auto-Scaling:** The fractal automatically fits any screen size while maintaining correct proportions.
-* **Real-Time Rendering Pipeline:** Updates the display ~35 times per second (every 28ms), calculating each pixel individually.
+* **Parameter Space Exploration:** Complex parameter `c` drifts smoothly and jumps to new coordinates every 9–13 seconds to generate distinct fractal geometries.
+* **HSB Escape-Time Coloring:** Maps escape velocity, iteration depth, and time-based hue shifts into smooth color gradients.
+* **Adaptive Iteration Depth:** Dynamically scales iteration limits (55–85 steps) to balance visual detail and frame rate.
+* **Real-Time Rendering:** Per-pixel software rendering at ~35 FPS (28 ms tick interval) with automatic aspect-ratio scaling across any screen resolution.
 
 ---
 
-## Installation & Run
+## Build & Run
 
-### Prerequisites
-
-* JDK 8 or higher
-* Git
-
-### Setup
-
-1. Clone the repository to your local machine:
 ```bash
-git clone https://github.com/sma1lo/JFractal.git
-```
-
-2. Navigate to the project root directory:
-```bash
-cd JFractal
-```
-
-3. Compile the source code:
-```bash
-./gradlew build
-```
-
-4. Run the application:
-```bash
+git clone https://github.com/sma1lo/JFractal.git && cd JFractal
 ./gradlew run
 ```
